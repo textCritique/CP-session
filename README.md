@@ -1,14 +1,14 @@
 # CP-session
 
-## 2nd December
+## 1st December
 
 ### cses
 
-[.] [Number Spiral](https://cses.fi/problemset/task/1071)
-[.] [Two Knights](https://cses.fi/problemset/task/1072)
+- [] [Number Spiral](https://cses.fi/problemset/task/1071)
+- [] [Two Knights](https://cses.fi/problemset/task/1072)
 
 ### book
 
 #### alexu
 
-[.] Two Pointers (ch-1)
+- [] Two Pointers (ch-1)
