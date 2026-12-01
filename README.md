@@ -4,8 +4,8 @@
 
 ### cses
 
-- [] [Number Spiral](https://cses.fi/problemset/task/1071)
-- [] [Two Knights](https://cses.fi/problemset/task/1072)
+- [x] [Number Spiral](https://cses.fi/problemset/task/1071)
+- [x] [Two Knights](https://cses.fi/problemset/task/1072)
 
 ### book
 
